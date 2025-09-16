@@ -1,0 +1,22 @@
+[
+  {
+    "id": "4e9399ad-4204-4a30-acc9-a28eb2e37751",
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "$2a$12$Gyxs/gYRNiFeWA.s1gKFp./BR5E39NeN/QR4hm64aWJzA921QBnPG",
+    "refreshTokens": [
+      {
+        "token": "e000d5e753ffeca4612cbeb00af5cddce14160b22016217e02a33e9a8042e7d476df590af4557939",
+        "createdAt": "2025-09-16T12:16:20.429Z",
+        "expiresAt": "2025-09-23T12:16:20.429Z"
+      },
+      {
+        "token": "5670cdfc3a836a2beaed0e7f48a6925cd082eecd07cf3f50b1ade418010e88d982c5017e24b06dff",
+        "createdAt": "2025-09-16T12:19:30.309Z",
+        "expiresAt": "2025-09-23T12:19:30.309Z"
+      }
+    ],
+    "createdAt": "2025-09-16T11:57:33.333Z",
+    "updatedAt": "2025-09-16T12:19:30.309Z"
+  }
+]

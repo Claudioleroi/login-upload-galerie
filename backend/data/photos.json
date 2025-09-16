@@ -1,0 +1,24 @@
+[
+  {
+    "id": "244100c7-447b-4056-90de-a92184302268",
+    "userId": "4e9399ad-4204-4a30-acc9-a28eb2e37751",
+    "filename": "134bddff-8d03-4054-a16f-44eb1231e776.jpg",
+    "originalName": "upload.jpg",
+    "title": null,
+    "description": null,
+    "tags": [],
+    "metadata": {
+      "format": "jpeg",
+      "colorSpace": "srgb",
+      "hasAlpha": false,
+      "density": 72
+    },
+    "urls": {
+      "original": "http://localhost:3000/api/uploads/original/134bddff-8d03-4054-a16f-44eb1231e776.jpg",
+      "medium": "http://localhost:3000/api/uploads/medium/134bddff-8d03-4054-a16f-44eb1231e776.jpg",
+      "thumbnail": "http://localhost:3000/api/uploads/thumbnail/134bddff-8d03-4054-a16f-44eb1231e776.jpg"
+    },
+    "uploadedAt": "2025-09-16T12:26:16.158Z",
+    "updatedAt": "2025-09-16T12:26:16.158Z"
+  }
+]
