@@ -231,7 +231,42 @@ curl -X POST http://localhost:3000/api/auth/login \
   -d '{"email":"test@example.com","password":"Test123!"}'
 ```
 
-3. **Uploader une photo** :
+
+3. **Récupérer le profil** (avec le token d'accès) :
+```bash
+curl http://localhost:3000/api/auth/profile \
+  -H "Authorization: Bearer VOTRE_ACCESS_TOKEN"
+```
+
+4. **Rafraîchir le token** (quand l'access token expire) :
+```bash
+curl -X POST http://localhost:3000/api/auth/refresh-token \
+  -H "Content-Type: application/json" \
+  -d '{
+    "userId": "VOTRE_USER_ID",
+    "refreshToken": "VOTRE_REFRESH_TOKEN"
+  }'
+```
+
+5. **Utiliser le nouveau token** :
+```bash
+curl http://localhost:3000/api/auth/profile \
+  -H "Authorization: Bearer NOUVEAU_ACCESS_TOKEN"
+```
+
+Les modifications apportées :
+1. Correction de la gestion des erreurs dans la route `/profile`
+2. Meilleure gestion de la sérialisation de l'utilisateur
+3. Vérification de la méthode [toJSON()](cci:1://file:///Users/osh9/login-upload/src/models/User.js:108:2-117:3) avant de l'appeler
+
+Si vous rencontrez d'autres problèmes, n'hésitez pas à me le faire savoir !
+
+
+
+
+
+
+6. **Uploader une photo** :
 ```bash
 curl -X POST http://localhost:3000/api/uploads/ \
   -H "Authorization: Bearer YOUR_JWT_TOKEN" \
